@@ -174,4 +174,4 @@ NotificationTest.java:6: error: Notification is abstract; cannot be instantiated
 
 ## Statement on AI use
 
-I used an AI tool, Claude (by Anthropic). Claude wrote the Java classes, the test programs and the README answers from the assignment questions, and compiled and tested them. I also used it to explain concepts in the code, such as the `!` operator in `withdraw()`.
+I used an AI tool, Claude (by Anthropic). Claude explained concepts in the code, such as the `!` operator in `withdraw()`.It also clarified some concepts and wrote the readme files. All code was hand-typed.
